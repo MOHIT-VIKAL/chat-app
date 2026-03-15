@@ -54,6 +54,3 @@ npm start
 
 ---
 
-Thanks to As a programmer for this complete video tutorial: Check out the [Video Tutorial on YouTube](https://youtu.be/HwCqsOis894) for a complete walkthrough!
-
-Enjoy building and deploying your very own real-time chat application! 🚀
